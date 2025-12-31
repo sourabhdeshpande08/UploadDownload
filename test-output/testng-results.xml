@@ -2,28 +2,28 @@
 <testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-12-31T12:01:04 IST" name="Default suite" finished-at="2025-12-31T12:01:18 IST" duration-ms="13967">
+  <suite started-at="2025-12-31T15:43:17 IST" name="UploadDownload" finished-at="2025-12-31T15:43:27 IST" duration-ms="10606">
     <groups>
     </groups>
-    <test started-at="2025-12-31T12:01:04 IST" name="Default test" finished-at="2025-12-31T12:01:18 IST" duration-ms="13967">
+    <test started-at="2025-12-31T15:43:17 IST" name="Web Table Automation" finished-at="2025-12-31T15:43:27 IST" duration-ms="10606">
       <class name="uploadAndDownload.webTableAutomation">
-        <test-method is-config="true" signature="launchApp()[pri:0, instance:uploadAndDownload.webTableAutomation@d21a74c]" started-at="2025-12-31T12:01:04 IST" name="launchApp" finished-at="2025-12-31T12:01:07 IST" duration-ms="2912" status="PASS">
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:uploadAndDownload.webTableAutomation@295cf707]" started-at="2025-12-31T15:43:17 IST" name="launchApp" finished-at="2025-12-31T15:43:18 IST" duration-ms="1365" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchApp -->
-        <test-method signature="getData()[pri:0, instance:uploadAndDownload.webTableAutomation@d21a74c]" started-at="2025-12-31T12:01:07 IST" name="getData" finished-at="2025-12-31T12:01:09 IST" duration-ms="1876" status="PASS">
+        <test-method signature="getData()[pri:0, instance:uploadAndDownload.webTableAutomation@295cf707]" started-at="2025-12-31T15:43:18 IST" name="getData" finished-at="2025-12-31T15:43:19 IST" duration-ms="593" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- getData -->
-        <test-method signature="webTableVerification()[pri:0, instance:uploadAndDownload.webTableAutomation@d21a74c]" started-at="2025-12-31T12:01:09 IST" name="webTableVerification" finished-at="2025-12-31T12:01:18 IST" duration-ms="8857" status="PASS">
+        <test-method signature="webTableVerification()[pri:0, instance:uploadAndDownload.webTableAutomation@295cf707]" started-at="2025-12-31T15:43:19 IST" name="webTableVerification" finished-at="2025-12-31T15:43:27 IST" duration-ms="8239" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- webTableVerification -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:uploadAndDownload.webTableAutomation@d21a74c]" started-at="2025-12-31T12:01:18 IST" name="tearDown" finished-at="2025-12-31T12:01:18 IST" duration-ms="232" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:uploadAndDownload.webTableAutomation@295cf707]" started-at="2025-12-31T15:43:27 IST" name="tearDown" finished-at="2025-12-31T15:43:27 IST" duration-ms="369" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- uploadAndDownload.webTableAutomation -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+    </test> <!-- Web Table Automation -->
+  </suite> <!-- UploadDownload -->
 </testng-results>

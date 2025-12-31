@@ -82,6 +82,7 @@ public class BaseTest {
 			
 		}
 		
+		@SuppressWarnings("deprecation")
 		@Test
 		public String getScreenshot(String failedTestCase) throws IOException
 		{
@@ -97,6 +98,7 @@ public class BaseTest {
 	 		return destinationFilePath;
 			
 		}
+		
 	
 	
 

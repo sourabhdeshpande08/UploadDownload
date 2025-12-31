@@ -2,20 +2,24 @@ package uploadAndDownload;
 
 
 import org.openqa.selenium.WebDriver;
+import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
 
 import com.aventstack.extentreports.ExtentReports;
 import com.aventstack.extentreports.ExtentTest;
 
+
 public class Listeners extends BaseTest implements ITestListener{
 	
 	WebDriver driver;
-	ListenersNG listen = new ListenersNG();
-	ExtentReports extent = listen.getExtentReport();
+	
+	ExtentReports extent = ListenersNG.getExtentReport();
+	
 	ExtentTest test;
-	ThreadLocal<ExtentTest> thread=new ThreadLocal();
+	ThreadLocal<ExtentTest> thread=new ThreadLocal<>();
 	String destinationFilePath;
+	
 	
 	@Override
 	public void onTestStart(ITestResult result)
@@ -59,6 +63,11 @@ public class Listeners extends BaseTest implements ITestListener{
 		
 		thread.get().addScreenCaptureFromPath(destinationFilePath, result.getMethod().getMethodName());
 		
+	  }
+	
+	@Override
+	public void onFinish(ITestContext context) {
+	    extent.flush();
 	  }
 	
 	
