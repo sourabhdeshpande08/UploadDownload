@@ -7,7 +7,7 @@
         <methods>
           <include name="tearDown"/>
           <include name="launchApp"/>
-          <include name="getData"/>
+          <include name="webTableVerification"/>
         </methods>
       </class> <!-- uploadAndDownload.webTableAutomation -->
     </classes>
